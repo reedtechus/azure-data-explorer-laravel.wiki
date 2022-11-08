@@ -11,5 +11,5 @@ Add the following to the `composer.json`
 Then run 
 ```bash
 composer remove reedtechus/azure-data-explorer
-composer require reedtechus/azure-data-explorer
+composer require reedtechus/azure-data-explorer --dev
 ```
